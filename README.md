@@ -14,7 +14,7 @@ A self-hosted solution that converts YouTube channels into podcast RSS feeds. Su
 - **Episode Playback**: Click episodes to play directly in your browser
 - **Web Interface**: Web UI with episode, individual channel refresh, and status monitoring
 
-![yt2rss screenshot](yt2rss_screenshot.png)
+![yt2rss web interface on mobile](yt2rss_screenshot.png)
 
 ## Quick Start
 
